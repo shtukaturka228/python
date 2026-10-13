@@ -5,6 +5,10 @@ def menu():
 
 def main():
     print("Мои расходы")
+    while True:
+        choice = menu()
+        if choice == "0":
+            break
 
 
 if __name__ == "__main__":
