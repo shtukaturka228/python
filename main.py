@@ -9,6 +9,7 @@ def main():
         choice = menu()
         if choice == "0":
             break
+        print("Такого пункта нет")
 
 
 if __name__ == "__main__":
