@@ -1,6 +1,6 @@
 def menu():
     print("0. Выход")
-    return input("Выберите пункт: ")
+    return input("Выберите пункт: ").strip()
 
 
 def main():
