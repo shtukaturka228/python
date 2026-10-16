@@ -5,6 +5,7 @@ def menu():
 
 def main():
     print("Мои расходы")
+    expenses = []
     while True:
         choice = menu()
         if choice == "0":
