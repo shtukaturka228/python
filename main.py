@@ -1,4 +1,5 @@
 def menu():
+    print("1. Добавить расход")
     print("0. Выход")
     return input("Выберите пункт: ").strip()
 
@@ -13,6 +14,9 @@ def main():
     expenses = []
     while True:
         choice = menu()
+        if choice == "1":
+            add(expenses)
+            continue
         if choice == "0":
             break
         print("Такого пункта нет")
