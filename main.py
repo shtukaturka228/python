@@ -5,7 +5,11 @@ def menu():
 
 
 def add(expenses):
-    amount = int(input("Сумма в рублях: "))
+    try:
+        amount = int(input("Сумма в рублях: "))
+    except ValueError:
+        print("Введите целое число")
+        return
     expenses.append({"amount": amount})
 
 
