@@ -10,6 +10,9 @@ def add(expenses):
     except ValueError:
         print("Введите целое число")
         return
+    if amount <= 0:
+        print("Сумма должна быть больше нуля")
+        return
     expenses.append({"amount": amount})
 
 
