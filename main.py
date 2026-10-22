@@ -14,6 +14,7 @@ def add(expenses):
         print("Сумма должна быть больше нуля")
         return
     expenses.append({"amount": amount})
+    print("Расход добавлен")
 
 
 def main():
