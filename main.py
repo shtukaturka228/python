@@ -17,6 +17,11 @@ def add(expenses):
     print("Расход добавлен")
 
 
+def show(expenses):
+    for item in expenses:
+        print(item["amount"], "руб.")
+
+
 def main():
     print("Мои расходы")
     expenses = []
