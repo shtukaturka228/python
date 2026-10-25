@@ -1,5 +1,6 @@
 def menu():
     print("1. Добавить расход")
+    print("2. Все расходы")
     print("0. Выход")
     return input("Выберите пункт: ").strip()
 
@@ -29,6 +30,9 @@ def main():
         choice = menu()
         if choice == "1":
             add(expenses)
+            continue
+        if choice == "2":
+            show(expenses)
             continue
         if choice == "0":
             break
