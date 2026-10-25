@@ -19,6 +19,9 @@ def add(expenses):
 
 
 def show(expenses):
+    if not expenses:
+        print("Расходов нет")
+        return
     for item in expenses:
         print(item["amount"], "руб.")
 
