@@ -14,7 +14,8 @@ def add(expenses):
     if amount <= 0:
         print("Сумма должна быть больше нуля")
         return
-    expenses.append({"amount": amount})
+    category = input("Категория: ").strip()
+    expenses.append({"amount": amount, "category": category})
     print("Расход добавлен")
 
 
