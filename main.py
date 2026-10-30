@@ -24,7 +24,7 @@ def show(expenses):
         print("Расходов нет")
         return
     for number, item in enumerate(expenses, 1):
-        print(f"{number}.", item["amount"], "руб.")
+        print(f"{number}.", item["category"], "-", item["amount"], "руб.")
 
 
 def main():
