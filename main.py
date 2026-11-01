@@ -27,6 +27,10 @@ def show(expenses):
         print(f"{number}.", item["category"], "-", item["amount"], "руб.")
 
 
+def total(expenses):
+    return sum(item["amount"] for item in expenses)
+
+
 def main():
     print("Мои расходы")
     expenses = []
