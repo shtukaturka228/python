@@ -25,6 +25,7 @@ def show(expenses):
         return
     for number, item in enumerate(expenses, 1):
         print(f"{number}.", item["category"], "-", item["amount"], "руб.")
+    print("Итого:", total(expenses), "руб.")
 
 
 def total(expenses):
