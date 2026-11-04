@@ -32,6 +32,13 @@ def total(expenses):
     return sum(item["amount"] for item in expenses)
 
 
+def remove(expenses):
+    show(expenses)
+    number = int(input("Номер записи: "))
+    if 1 <= number <= len(expenses):
+        expenses.pop(number - 1)
+
+
 def main():
     print("Мои расходы")
     expenses = []
