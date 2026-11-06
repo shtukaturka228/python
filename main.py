@@ -36,7 +36,11 @@ def remove(expenses):
     show(expenses)
     if not expenses:
         return
-    number = int(input("Номер записи: "))
+    try:
+        number = int(input("Номер записи: "))
+    except ValueError:
+        print("Нужен номер записи")
+        return
     if 1 <= number <= len(expenses):
         expenses.pop(number - 1)
 
