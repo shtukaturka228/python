@@ -43,6 +43,8 @@ def remove(expenses):
         return
     if 1 <= number <= len(expenses):
         expenses.pop(number - 1)
+    else:
+        print("Нет такой записи")
 
 
 def main():
