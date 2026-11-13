@@ -1,3 +1,10 @@
+import json
+from pathlib import Path
+
+
+FILE = Path(__file__).with_name("expenses.json")
+
+
 def menu():
     print("\n1. Добавить расход")
     print("2. Все расходы")
