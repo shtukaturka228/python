@@ -57,6 +57,11 @@ def remove(expenses):
         print("Нет такой записи")
 
 
+def save(expenses):
+    with FILE.open("w", encoding="utf-8") as file:
+        json.dump(expenses, file)
+
+
 def main():
     print("Мои расходы")
     expenses = []
