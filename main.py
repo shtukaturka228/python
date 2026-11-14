@@ -59,7 +59,7 @@ def remove(expenses):
 
 def save(expenses):
     with FILE.open("w", encoding="utf-8") as file:
-        json.dump(expenses, file)
+        json.dump(expenses, file, ensure_ascii=False, indent=2)
 
 
 def main():
