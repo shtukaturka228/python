@@ -62,6 +62,13 @@ def save(expenses):
         json.dump(expenses, file, ensure_ascii=False, indent=2)
 
 
+def load():
+    if not FILE.exists():
+        return []
+    with FILE.open(encoding="utf-8") as file:
+        return json.load(file)
+
+
 def main():
     print("Мои расходы")
     expenses = []
