@@ -71,7 +71,7 @@ def load():
 
 def main():
     print("Мои расходы")
-    expenses = []
+    expenses = load()
     while True:
         choice = menu()
         if choice == "1":
@@ -84,6 +84,7 @@ def main():
             remove(expenses)
             continue
         if choice == "0":
+            save(expenses)
             break
         print("Такого пункта нет")
 
