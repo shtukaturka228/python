@@ -24,6 +24,7 @@ def add(expenses):
         return
     category = input("Категория: ").strip() or "Прочее"
     expenses.append({"amount": amount, "category": category})
+    save(expenses)
     print("Расход добавлен")
 
 
