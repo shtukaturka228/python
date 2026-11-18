@@ -53,6 +53,7 @@ def remove(expenses):
     if 1 <= number <= len(expenses):
         if input("Удалить запись? (да/нет): ").strip().lower() == "да":
             expenses.pop(number - 1)
+            save(expenses)
             print("Запись удалена")
     else:
         print("Нет такой записи")
