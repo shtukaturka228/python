@@ -86,7 +86,6 @@ def main():
             remove(expenses)
             continue
         if choice == "0":
-            save(expenses)
             break
         print("Такого пункта нет")
 
