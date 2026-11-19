@@ -1,4 +1,5 @@
 import json
+from datetime import date
 from pathlib import Path
 
 
@@ -23,7 +24,7 @@ def add(expenses):
         print("Сумма должна быть больше нуля")
         return
     category = input("Категория: ").strip() or "Прочее"
-    expenses.append({"amount": amount, "category": category})
+    expenses.append({"amount": amount, "category": category, "date": date.today().isoformat()})
     save(expenses)
     print("Расход добавлен")
 
