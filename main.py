@@ -73,7 +73,11 @@ def load():
 
 def main():
     print("Мои расходы")
-    expenses = load()
+    try:
+        expenses = load()
+    except (OSError, ValueError):
+        print("Не удалось прочитать expenses.json. Проверьте файл.")
+        return
     while True:
         choice = menu()
         if choice == "1":
