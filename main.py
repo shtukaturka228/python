@@ -72,6 +72,15 @@ def load():
         return json.load(file)
 
 
+def by_category(expenses):
+    category = input("Название категории: ").strip()
+    result = []
+    for item in expenses:
+        if item["category"] == category:
+            result.append(item)
+    show(result)
+
+
 def main():
     print("Мои расходы")
     try:
