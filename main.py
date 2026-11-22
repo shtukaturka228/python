@@ -77,7 +77,7 @@ def by_category(expenses):
     category = input("Название категории: ").strip()
     result = []
     for item in expenses:
-        if item["category"] == category:
+        if item["category"].lower() == category.lower():
             result.append(item)
     show(result)
 
