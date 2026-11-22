@@ -10,6 +10,7 @@ def menu():
     print("\n1. Добавить расход")
     print("2. Все расходы")
     print("3. Удалить расход")
+    print("4. По категории")
     print("0. Выход")
     return input("Выберите пункт: ").strip()
 
@@ -98,6 +99,9 @@ def main():
             continue
         if choice == "3":
             remove(expenses)
+            continue
+        if choice == "4":
+            by_category(expenses)
             continue
         if choice == "0":
             break
