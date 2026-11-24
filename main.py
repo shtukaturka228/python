@@ -82,6 +82,11 @@ def by_category(expenses):
     show(result)
 
 
+def by_date(expenses):
+    day = input("Дата (ГГГГ-ММ-ДД): ").strip()
+    show([item for item in expenses if item.get("date") == day])
+
+
 def main():
     print("Мои расходы")
     try:
