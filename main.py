@@ -11,6 +11,7 @@ def menu():
     print("2. Все расходы")
     print("3. Удалить расход")
     print("4. По категории")
+    print("5. За день")
     print("0. Выход")
     return input("Выберите пункт: ").strip()
 
@@ -107,6 +108,9 @@ def main():
             continue
         if choice == "4":
             by_category(expenses)
+            continue
+        if choice == "5":
+            by_date(expenses)
             continue
         if choice == "0":
             break
