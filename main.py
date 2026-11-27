@@ -85,6 +85,11 @@ def by_category(expenses):
 
 def by_date(expenses):
     day = input("Дата (ГГГГ-ММ-ДД): ").strip()
+    try:
+        day = date.fromisoformat(day).isoformat()
+    except ValueError:
+        print("Неверная дата")
+        return
     show([item for item in expenses if item.get("date") == day])
 
 
