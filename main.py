@@ -84,7 +84,7 @@ def by_category(expenses):
 
 
 def by_date(expenses):
-    day = input("Дата (ГГГГ-ММ-ДД): ").strip()
+    day = input("Дата (ГГГГ-ММ-ДД, Enter — сегодня): ").strip() or date.today().isoformat()
     try:
         day = date.fromisoformat(day).isoformat()
     except ValueError:
