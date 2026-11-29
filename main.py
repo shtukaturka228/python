@@ -98,6 +98,13 @@ def monthly_total(expenses):
     return total([item for item in expenses if item.get("date", "").startswith(month)])
 
 
+def budget(expenses):
+    spent = monthly_total(expenses)
+    print("За этот месяц потрачено:", spent, "руб.")
+    limit = int(input("Бюджет на месяц: "))
+    print("Осталось:", limit - spent, "руб.")
+
+
 def main():
     print("Мои расходы")
     try:
