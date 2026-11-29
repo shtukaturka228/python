@@ -93,6 +93,11 @@ def by_date(expenses):
     show([item for item in expenses if item.get("date") == day])
 
 
+def monthly_total(expenses):
+    month = date.today().isoformat()[:7]
+    return total([item for item in expenses if item.get("date", "").startswith(month)])
+
+
 def main():
     print("Мои расходы")
     try:
