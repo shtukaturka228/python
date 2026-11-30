@@ -101,7 +101,14 @@ def monthly_total(expenses):
 def budget(expenses):
     spent = monthly_total(expenses)
     print("За этот месяц потрачено:", spent, "руб.")
-    limit = int(input("Бюджет на месяц: "))
+    try:
+        limit = int(input("Бюджет на месяц: "))
+    except ValueError:
+        print("Введите целое число")
+        return
+    if limit <= 0:
+        print("Бюджет должен быть больше нуля")
+        return
     print("Осталось:", limit - spent, "руб.")
 
 
