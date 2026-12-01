@@ -110,6 +110,9 @@ def budget(expenses):
     if limit <= 0:
         print("Бюджет должен быть больше нуля")
         return
+    if spent > limit:
+        print("Перерасход:", spent - limit, "руб.")
+        return
     print("Осталось:", limit - spent, "руб.")
 
 
