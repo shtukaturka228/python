@@ -116,6 +116,15 @@ def budget(expenses):
     print("Осталось:", limit - spent, "руб.")
 
 
+def stats(expenses):
+    sums = {}
+    for item in expenses:
+        name = item["category"].lower()
+        sums[name] = sums.get(name, 0) + item["amount"]
+    for name, amount in sums.items():
+        print(name, "-", amount, "руб.")
+
+
 def main():
     print("Мои расходы")
     try:
