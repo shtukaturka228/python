@@ -13,6 +13,7 @@ def menu():
     print("4. По категории")
     print("5. За день")
     print("6. Бюджет на месяц")
+    print("7. Статистика по категориям")
     print("0. Выход")
     return input("Выберите пункт: ").strip()
 
@@ -151,6 +152,9 @@ def main():
             continue
         if choice == "6":
             budget(expenses)
+            continue
+        if choice == "7":
+            stats(expenses)
             continue
         if choice == "0":
             break
