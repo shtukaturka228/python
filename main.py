@@ -118,6 +118,9 @@ def budget(expenses):
 
 
 def stats(expenses):
+    if not expenses:
+        print("Расходов нет")
+        return
     sums = {}
     for item in expenses:
         name = item["category"].lower()
