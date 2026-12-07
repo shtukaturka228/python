@@ -127,6 +127,7 @@ def stats(expenses):
         sums[name] = sums.get(name, 0) + item["amount"]
     for name, amount in sums.items():
         print(name, "-", amount, "руб.")
+    print("Всего:", total(expenses), "руб.")
 
 
 def main():
