@@ -141,28 +141,22 @@ def main():
         choice = menu()
         if choice == "1":
             add(expenses)
-            continue
-        if choice == "2":
+        elif choice == "2":
             show(expenses)
-            continue
-        if choice == "3":
+        elif choice == "3":
             remove(expenses)
-            continue
-        if choice == "4":
+        elif choice == "4":
             by_category(expenses)
-            continue
-        if choice == "5":
+        elif choice == "5":
             by_date(expenses)
-            continue
-        if choice == "6":
+        elif choice == "6":
             budget(expenses)
-            continue
-        if choice == "7":
+        elif choice == "7":
             stats(expenses)
-            continue
-        if choice == "0":
+        elif choice == "0":
             break
-        print("Такого пункта нет")
+        else:
+            print("Такого пункта нет")
 
 
 if __name__ == "__main__":
