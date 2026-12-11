@@ -28,7 +28,11 @@ def add(expenses):
         print("Сумма должна быть больше нуля")
         return
     category = input("Категория: ").strip() or "Прочее"
-    expenses.append({"amount": amount, "category": category, "date": date.today().isoformat()})
+    expenses.append({
+        "amount": amount,
+        "category": category,
+        "date": date.today().isoformat()
+    })
     save(expenses)
     print("Расход добавлен")
 
