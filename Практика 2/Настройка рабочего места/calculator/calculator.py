@@ -19,6 +19,7 @@ def divide(a, b):
         return "Ошибка: деление на ноль"
     return a / b
 
+
 if __name__ == "__main__":
     a = float(input("Введите первое число: "))
     b = float(input("Введите второе число: "))
