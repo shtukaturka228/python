@@ -15,8 +15,9 @@ def multiply(a, b):
 
 def divide(a, b):
     """Возвращает частное двух чисел."""
+    if b == 0:
+        return "Ошибка: деление на ноль"
     return a / b
-
 
 if __name__ == "__main__":
     a = float(input("Введите первое число: "))
