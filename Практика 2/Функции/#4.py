@@ -1,7 +1,10 @@
+"""Генерация паролей с заданными параметрами."""
+
 import random
 
 
 def password(length, symbols):
+    """Генерирует пароль заданной длины из выбранных символов."""
     result = ""
 
     for i in range(length):

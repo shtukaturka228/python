@@ -1,4 +1,8 @@
+"""Определение попадания участника в тройку победителей."""
+
+
 def check_winners(scores, student_score):
+    """Проверяет, входит ли участник в тройку победителей."""
     scores = sorted(scores, reverse=True)
 
     if student_score in scores[:3]:
